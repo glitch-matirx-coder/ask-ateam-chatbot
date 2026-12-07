@@ -1,0 +1,248 @@
+aTeam Soft Solutions - Company Knowledge Base
+Source: ateamsoftsolutions.com (compiled 7 December 2026)
+
+==================================================
+1. ABOUT THE COMPANY
+==================================================
+aTeam Soft Solutions is a digital engineering and IT staffing company. It builds
+AI-native products, agentic AI systems and custom software, and provides vetted
+software developers to clients through IT staff augmentation.
+
+The company describes its team as an exclusive group of the top 5% of software
+engineers. It focuses on AI-powered development, fast delivery and cost savings
+for clients.
+
+Official website: https://ateamsoftsolutions.com
+The company operates only this website.
+
+==================================================
+2. OFFICES AND CONTACT DETAILS
+==================================================
+India (Trivandrum)
+  Address: -2 Level, Thejaswini Building, Technopark, Trivandrum, Kerala, India
+  Phone: +91 88932 01745
+
+UAE (Dubai)
+  Address: Dubai Silicon Oasis, Dubai, UAE
+  Phone: +971 58 970 1745
+
+USA (Albuquerque)
+  Address: 1209 Mountain Road Place NE, Suite R, Albuquerque, NM 87110, USA
+  Phone: +1 (505) 464-6115
+
+WhatsApp: +91 88932 01745
+Email: Each office has an email address on the website's Contact Us page.
+Contact form: https://ateamsoftsolutions.com/contact-us
+Meetings: A Calendly booking link is available on the website.
+Quotes: Clients can request a quote and receive it within 48 hours.
+Office hours: Not published on the website.
+
+Social media
+  LinkedIn: linkedin.com/company/ateamsoftsolutions
+  Facebook: facebook.com/ateamsoftsolutions
+  Instagram: instagram.com/ateamsoftsolutions
+  Twitter/X: twitter.com/IndiaAteam
+
+==================================================
+3. SERVICES
+==================================================
+Application and product engineering
+  - Application development
+  - MVP development (the company says 50% faster and 40% cheaper)
+  - AI-powered software development
+
+Artificial intelligence
+  - Agentic AI automation
+  - AI agent development
+  - LLM integration and LLM-powered solutions
+  - RAG (retrieval-augmented generation) solutions
+  - Data preparation and annotation
+
+Enterprise systems
+  - ERP
+  - CRM (including Zoho CRM)
+  - GHL Australia
+
+Staffing and support
+  - IT staff augmentation ("forward-deployed engineers")
+  - Dedicated developers
+  - Managed IT services
+  - IT audit
+  - Digital strategy and custom digital solutions
+
+==================================================
+4. AGENTIC AI AUTOMATION
+==================================================
+aTeam designs, builds and runs AI agents that complete business workflows from
+start to finish, such as bookings, insurance claims, supplier updates and
+reporting. The agents act inside a client's systems rather than only answering
+questions. The company focuses on regulated GCC enterprises and says it has
+20+ enterprise clients in the region.
+
+Process
+  1. Discovery (weeks 1-2): map where manual work costs time and money, and
+     deliver an opportunity map.
+  2. Build (weeks 3-8): build one agent and deploy it on a real workflow in
+     production.
+  3. Run and scale: review live results, then move to the next workflow.
+
+Example use cases
+  - Healthcare: 24/7 patient appointment booking over WhatsApp; AI claims
+    adjudication to reduce rejections
+  - Dental clinics: WhatsApp booking agent (company reports 60% fewer
+    front-desk calls)
+  - Sales: AI voice receptionist and lead capture across Meta, Google and
+    WhatsApp
+  - Supply chain: turning supplier updates from email, WhatsApp and portals
+    into ERP records
+  - Finance: invoice matching, collections and month-end close support
+  - Logistics: customs documentation and exception escalation
+  - Insurance: claims document review with audit trails
+  - Reporting: automated ERP reports and summaries
+
+Technologies
+  Models: Anthropic Claude, OpenAI, Google Gemini, AWS Bedrock, Azure OpenAI,
+  G42 Core42
+  Tools: LangGraph, CrewAI, LlamaIndex, Supabase, Postgres with pgvector, n8n,
+  Temporal
+  The company is not tied to one vendor and chooses models and hosting based on
+  data residency, latency and budget.
+
+Frequently asked questions
+  How fast can we go live?
+    A focused agent can be in production in about 4-6 weeks. A full deployment
+    with guardrails and team training takes about 90 days.
+  What will it cost?
+    The first agent has a fixed scope and a known upfront cost. The discovery
+    call includes an estimate of current costs and expected savings.
+  Where is our data stored? Is it used for training?
+    The client chooses the location (for example a UAE sovereign cloud, an AWS
+    or Azure UAE region, or on-premises). Customer data is not used to train
+    foundation models, and this is guaranteed in the contract.
+  What happens when the agent makes a mistake?
+    Uncertain cases go to a human, a guardrail layer blocks out-of-policy
+    actions, and every decision is logged.
+  Will it work with our existing systems?
+    Yes. It integrates with ERP, EHR, CRM, WhatsApp and portals.
+  Do we own what is built?
+    Yes. The client owns the code, prompts, evaluation data and runbooks from
+    the start. There are no platform fees.
+  Can we exit if it is not working?
+    Yes. Clients can leave after any phase without a cancellation penalty.
+
+==================================================
+5. IT STAFF AUGMENTATION
+==================================================
+aTeam provides vetted developers from India who work as dedicated members of the
+client's team.
+
+Key features
+  - 14-day no-cost trial to confirm the developer is a good fit
+  - Onboarding in under one week
+  - No recruitment fees
+  - Flexible engagement with no fixed-term lock-in
+  - At least 4 hours of overlap with US time zones
+  - Dedicated project manager
+  - Strict NDA and confidentiality, and US-compliant IP protection
+  - The company says costs are 50-70% lower than onshore developers
+
+Vetting process (share of applicants who pass each stage)
+  1. Language and personality: 42.5%
+  2. In-depth skill review: 21%
+  3. Live screening: 13%
+  4. Test task: 7.5%
+  5. Continuous evaluation: 5.5%
+
+Staffing options
+  - Senior Developer: 6-10 years of JavaScript or PHP experience
+  - Junior Developer: 2-5 years of JavaScript or PHP experience
+  - Start Up Plan: one frontend and one backend developer, plus on-demand UI/UX,
+    QA and project management
+  Prices are not published; clients contact the company for a quote.
+
+Technologies: JavaScript, PHP, Angular, Node.js, AWS, GCP, Azure, Docker, Git,
+SonarQube, test-driven development.
+
+==================================================
+6. CARE FRAMEWORK (AI-DRIVEN DEVELOPMENT)
+==================================================
+CARE is aTeam's own framework for building software with AI tools.
+  C - Context-driven: the AI reads the project's key files before writing code
+  A - AI-Guarded: guardrails such as PII scrubbing, output validation and audit
+      logging are built into the pipeline
+  R - Reference-based: rules are kept in files, not in people's heads
+  E - Evidence-backed: decisions, prompts and incidents are logged and
+      version-controlled
+
+It uses 14 markdown files in the project repository, 8 rules enforced as CI
+checks (for example: no real production data in prompts, and a human reviews
+all AI-generated code before merge), and 3 phases per work session (before,
+during and after). It works with tools such as Claude Code, Cursor and GitHub
+Copilot.
+
+==================================================
+7. INDUSTRIES
+==================================================
+Logistics, healthcare, fintech, automobile, retail and manufacturing.
+
+==================================================
+8. PRODUCTS
+==================================================
+  - Neura AI (neuraai.health)
+  - V Code (vcode-ai.com)
+  - Archive GPT (archive-gpt.com)
+  - Lead Connect Voice AI (lead-connectvoiceai.com)
+  - Answerbeam
+  - NurseRoster
+  - Recruitment Automation Platform
+  - Pharmacy Analytics
+  - Purchase Planner Agentic AI
+
+==================================================
+9. CLIENTS, PARTNERSHIPS AND CASE STUDIES
+==================================================
+Clients shown on the website: Vodafone, The New American, Design in DC,
+550 Group, Jvolve.
+
+Partnerships and certifications
+  - OpenAI Select Partner
+  - Claude Certified Services Partner
+  - 15 Claude Certified Architects
+  - Listed on GoodFirms, Clutch, AppFutura and Upwork (rating shown: 4.8)
+
+Case studies
+  - AI lead qualification for an auto dealership
+  - Predictive analytics for civil engineering (company reports 35% better
+    forecast accuracy)
+  - Freight aggregator automation
+  - Hospital appointment booking automation (company reports 40% less staff
+    workload)
+  - Global logistics route optimisation
+
+==================================================
+10. CAREERS
+==================================================
+Company values: People come first; No fine print; It's on us; Simpler is better;
+Push the envelope.
+
+Open roles listed on the website (December 2026)
+  - Senior React JS Developer (5+ years; Trivandrum or remote)
+  - Senior Node JS Developer (5+ years; Trivandrum)
+  - Business Development Executive, Outbound IT Services (1+ year, Middle East
+    sales experience)
+  - Technical Lead, Java / Node.js / TypeScript (15+ years; 6-month contract)
+  - Senior DevOps Engineer, AWS (5+ years; 6-month contract)
+
+How to apply
+  1. Click "Apply" on a job listing on the Careers page and send your CV.
+  2. Take a short call about your experience and goals.
+  3. Meet the team in person or online.
+  For roles not listed, candidates can email the careers address shown on the
+  website.
+
+==================================================
+11. FRAUD WARNING
+==================================================
+Scammers have impersonated aTeam Soft Solutions with look-alike websites that
+offer fake jobs and ask for payments. aTeam operates only
+ateamsoftsolutions.com and never asks for payment for job opportunities.
